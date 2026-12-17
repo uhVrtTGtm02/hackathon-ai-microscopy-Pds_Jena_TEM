@@ -23,7 +23,8 @@ answers for the 92 challenge cases, so we do not know our score on them.
 | Part B: material and lattice parameter of the 32 diffraction patterns | `part_b/run.py` | [part_b/README.md](part_b/README.md) |
 | Both parts in one file, as submitted | `scripts/predict_all.py` | [docs/reproduction.md](docs/reproduction.md) |
 
-The [report](report/README.md) and the [video](video/README.md) have their own folders.
+We also have a [report (PDF, 4 pages)](report/Report_combined.pdf) and a [video (4 minutes)](video/Combined.mp4). Their folders,
+[report](report/README.md) and [video](video/README.md), explain how the method names there match the code.
 
 ## Quick start
 

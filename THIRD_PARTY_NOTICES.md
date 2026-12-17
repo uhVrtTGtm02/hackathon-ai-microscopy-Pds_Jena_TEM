@@ -40,6 +40,9 @@ and reproduced.
 - `src/tem_inverse/part_b/diffraction.py`
 - `experiments/exit_wave/exit_wave.py`
 
+The report in `report/` and the video in `video/` belong to their authors and are not covered by the MIT license either. The
+logos they show belong to the institutions.
+
 ## Python packages
 
 NumPy, SciPy and pandas are used under their BSD licenses, PyTorch (optional) under its BSD-style
