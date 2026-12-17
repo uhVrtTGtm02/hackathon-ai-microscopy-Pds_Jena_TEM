@@ -1,0 +1,20 @@
+{
+  "method": "P*: robust CTF fit (M1) followed by joint refinement",
+  "focus_offset_nm": 1.15,
+  "image_shape": [
+    224,
+    224
+  ],
+  "kV": 200,
+  "Cs_mm": 1.2,
+  "pixel_A": 0.892857,
+  "calibration_tolerance": 0.000001,
+  "range_defocus_nm": [
+    -150,
+    -20
+  ],
+  "range_astigmatism_nm": [
+    0,
+    40
+  ]
+}

@@ -1,0 +1,216 @@
+{
+ "description": "SHA-256 of the files used in the research runs, or received from the author of Part B (research_sha256), and of the copies in this repository (sha256).",
+ "code_and_checkpoints": [
+  {
+   "file": "src/tem_inverse/part_a/ctf_fit.py",
+   "research_file": "ctf_fit.py",
+   "research_sha256": "84ce1240f2a532abeaba755b1219a6c03cdad9cdde907e6877873d103ed848dd",
+   "sha256": "84ce1240f2a532abeaba755b1219a6c03cdad9cdde907e6877873d103ed848dd",
+   "change": "none"
+  },
+  {
+   "file": "src/tem_inverse/part_a/ctf_physics.py",
+   "research_file": "ctf_physics.py",
+   "research_sha256": "9dbf3e3c02337e42cbba725e930fa6206081c6f1134f26828e0738c3f0c9da4a",
+   "sha256": "9dbf3e3c02337e42cbba725e930fa6206081c6f1134f26828e0738c3f0c9da4a",
+   "change": "none"
+  },
+  {
+   "file": "src/tem_inverse/part_a/weighting.py",
+   "research_file": "contract.py",
+   "research_sha256": "6aa449182ef558b6abed3116194614cb16337f8891bafe69814155be0e26fb14",
+   "sha256": "0efb4da0046d7a3f96cf1e3b3472d5151f147ff369b0f76478f085e5d120c988",
+   "change": "functions used by inference copied from a larger module"
+  },
+  {
+   "file": "src/tem_inverse/part_a/estimator.py",
+   "research_file": "estimator.py",
+   "research_sha256": "c255106b8b6ecd27e0841b53e031664bbf541605d12bd80300b15ee4e179492b",
+   "sha256": "57a54da7d7fd0a67927734b604e6d642e22146ee8a5038fe0ca766ca6442644d",
+   "change": "imports; the +1.15 nm offset is read from configs/part_a.json"
+  },
+  {
+   "file": "src/tem_inverse/part_a/refinement.py",
+   "research_file": "comparators.py",
+   "research_sha256": "2f46395ff78d507471f1a293a013bf452de9214c30e135802e9a4d01e9f91d5d",
+   "sha256": "267c21363c03c8bd189c0cda54745ab9a63d68926f83b86dafe2a764ccbb4138",
+   "change": "the P* part of a larger module; imports"
+  },
+  {
+   "file": "src/tem_inverse/part_b/diffraction.py",
+   "research_file": "PartB.py",
+   "research_sha256": "ca64ffdf2da1cb8a012d0c1971eb22de63271dbdea2c98b7ddcccbc96d6cdaab",
+   "sha256": "10e652c003dcb0d8b9ffd610e57f586d169451a878ad95a4b21b0da8f3657980",
+   "change": "template arrays come from a dictionary that templates.py fills after checking their hashes"
+  },
+  {
+   "file": "src/tem_inverse/ml/residual_cnn.py",
+   "research_file": "models.py",
+   "research_sha256": "d9bf8a6ce0665fa33e217fa6a7a2de8aeb5b11bd3936a4336a467765d01cc6f1",
+   "sha256": "798a9f525048a5ecfdb6cc8fd88145d0f6b0a6b2dcfcf3845ba63bc8967465a0",
+   "change": "the M6 network and its inference only"
+  },
+  {
+   "file": "src/tem_inverse/ml/direct_cnn.py",
+   "research_file": "cnn.py",
+   "research_sha256": "ae848b56a177b48e0a57df4513f5f1af1e3de51297e34deb9095cefc734e0f8d",
+   "sha256": "c533af1bb891b747e891d2f8382deadd8231fb74d9d47b0e67209c7358532444",
+   "change": "network and spectrum code merged for inference"
+  },
+  {
+   "file": "experiments/exit_wave/exit_wave.py",
+   "research_file": "PartA.py",
+   "research_sha256": "4ef86b7c0b50ad3b0d93614358dcb1764b3d88558c09a1f6ebcb044537eac141",
+   "sha256": "b8314b4f20d35ac6666d76e31217db5fb5ccc086b975cbb7fcc2a7d1da98ba12",
+   "change": "asset folder location and one error message"
+  },
+  {
+   "file": "models/best_M6.pt",
+   "research_file": "best_M6.pt",
+   "research_sha256": "e0a99c9cc9ebbc12efbc2634089a97ed93974d38493a72b2de4691b35e63c451",
+   "sha256": "e0a99c9cc9ebbc12efbc2634089a97ed93974d38493a72b2de4691b35e63c451",
+   "change": "none"
+  },
+  {
+   "file": "models/standardizer.json",
+   "research_file": "standardizer.json",
+   "research_sha256": "491f0b031ff9fb7570b864644925ad0ce2a48b3aef38c04af3397474177fcc23",
+   "sha256": "491f0b031ff9fb7570b864644925ad0ce2a48b3aef38c04af3397474177fcc23",
+   "change": "none"
+  },
+  {
+   "file": "models/direct_cnn_seed1.pt",
+   "research_file": "best.pt",
+   "research_sha256": "a79a9fafaf74d275b684d9e2ca9c55b671751acb90d2d5f94ee575998e05c7e1",
+   "sha256": "a79a9fafaf74d275b684d9e2ca9c55b671751acb90d2d5f94ee575998e05c7e1",
+   "change": "none"
+  }
+ ],
+ "part_b_package": [
+  {
+   "file": "part_b/HACKATHON_LICENSE.md",
+   "research_file": "part_b/HACKATHON_LICENSE.md",
+   "research_sha256": "931d42479bcf1d18dcd7bb7ff4300ab4547ccfe5dfd49e3fddc6dc76af5a85c1",
+   "sha256": "931d42479bcf1d18dcd7bb7ff4300ab4547ccfe5dfd49e3fddc6dc76af5a85c1",
+   "change": "none"
+  },
+  {
+   "file": "part_b/README.md",
+   "research_file": "part_b/README.md",
+   "research_sha256": "571a321d18e7e739bac93047613a15f4acc4112229a8a4a02d15eac3fbc62301",
+   "sha256": "dcaa8f377e69b31cb08d9c2bd02f5a43df280442a621522fe19c75c6abcb4c0d",
+   "change": "run commands for this repository, a table of files, the corrected name of train_optional.py, our rerun and the license note"
+  },
+  {
+   "file": "part_b/analysis.py",
+   "research_file": "part_b/analysis.py",
+   "research_sha256": "b8d1e70e2c9d0ed48e52b05a37095b3d80a0c11fa34834b92907641e575f9dd5",
+   "sha256": "b8d1e70e2c9d0ed48e52b05a37095b3d80a0c11fa34834b92907641e575f9dd5",
+   "change": "none"
+  },
+  {
+   "file": "part_b/diffraction.py",
+   "research_file": "part_b/diffraction.py",
+   "research_sha256": "7fe0bf0e29a6e3ea90bc430ab1fb5ac1bf9c5d760d2e921a0e5805cd1c3b1e2c",
+   "sha256": "7fe0bf0e29a6e3ea90bc430ab1fb5ac1bf9c5d760d2e921a0e5805cd1c3b1e2c",
+   "change": "none"
+  },
+  {
+   "file": "part_b/presented_predictions.csv",
+   "research_file": "part_b/presented_predictions.csv",
+   "research_sha256": "37dcb2db5f09734362e566a59519c4149359437e1704c4c49c034225aa7b2548",
+   "sha256": "37dcb2db5f09734362e566a59519c4149359437e1704c4c49c034225aa7b2548",
+   "change": "none"
+  },
+  {
+   "file": "part_b/requirements.txt",
+   "research_file": "part_b/requirements.txt",
+   "research_sha256": "7cc9a7650ef4bf55dd0efdab27183678af5ca6ef6b82fe1bcd83f29900125695",
+   "sha256": "7cc9a7650ef4bf55dd0efdab27183678af5ca6ef6b82fe1bcd83f29900125695",
+   "change": "none"
+  },
+  {
+   "file": "part_b/run.py",
+   "research_file": "part_b/run.py",
+   "research_sha256": "7cf214388462c8aceb880a5abdf8c78647437b39e99d253f5fdc2dde5e07e44c",
+   "sha256": "7cf214388462c8aceb880a5abdf8c78647437b39e99d253f5fdc2dde5e07e44c",
+   "change": "none"
+  },
+  {
+   "file": "part_b/templates.npz",
+   "research_file": "part_b/templates.npz",
+   "research_sha256": "b29ed173ae35ecf596a40f5b445e04cdce04d90d9ee495a265ce8b9fac6e8014",
+   "sha256": "b29ed173ae35ecf596a40f5b445e04cdce04d90d9ee495a265ce8b9fac6e8014",
+   "change": "none"
+  },
+  {
+   "file": "part_b/train_optional.py",
+   "research_file": "part_b/train_optional.py",
+   "research_sha256": "05ed6e21e407da12c95888e8a3aba81e4e3e492d0354ee4f7366c8d014e4824f",
+   "sha256": "05ed6e21e407da12c95888e8a3aba81e4e3e492d0354ee4f7366c8d014e4824f",
+   "change": "none"
+  }
+ ],
+ "configurations": [
+  {
+   "file": "src/tem_inverse/configs/part_a.json",
+   "sha256": "6f2b63993ac94adf264c9e08056f79df135b773d073e0dc5dfc4866c7d5ccb69"
+  },
+  {
+   "file": "src/tem_inverse/configs/part_b.json",
+   "sha256": "121cff9c9623bd69611f3712caa9ef71fc0c827852f100e61f7dd63d96008ff3"
+  },
+  {
+   "file": "src/tem_inverse/configs/upstream.json",
+   "sha256": "f1b0d8d51aa4af006300fcda70e591dd569ea408a9632215c5fcfdf8561f8bea"
+  }
+ ],
+ "frozen_outputs": [
+  {
+   "file": "results/frozen/predictions.csv",
+   "sha256": "9c018d5fcbe509fdc2e287942ac37fc1a21e87eb27f336e1605caa7d3bd0f763"
+  },
+  {
+   "file": "results/frozen/part_a_M0.csv",
+   "sha256": "3b9d1aa1ae0e317669d71106d23ec7af3f6c46673909d4665d5b7e1f0c1846d7"
+  },
+  {
+   "file": "results/frozen/part_a_M1.csv",
+   "sha256": "fa9473d873fddc779020e43f97e29fb39967956e0ee11b3f561d525505cc1f83"
+  },
+  {
+   "file": "results/frozen/part_a_M6.csv",
+   "sha256": "b255d736736adb3c4d405a541ebfd8e66231096f7c23076495d5046767583df6"
+  },
+  {
+   "file": "results/frozen/part_a_direct_cnn.csv",
+   "sha256": "80eabb853f1a39140b6abd4920c5cd945286f0cb52e31e603524cf7b37c72697"
+  },
+  {
+   "file": "results/frozen/part_b_diagnostics.csv",
+   "sha256": "deee7819820de484f48eaf6252a2e3b26a39ecf13f517146311bdb835049ed6d"
+  },
+  {
+   "file": "results/frozen/part_a_exit_wave.csv",
+   "sha256": "6696d289cbb9f0505b9d61a2f94e14526fb1ab2ceb232c58bb330c38189f949c"
+  }
+ ],
+ "validation_records": [
+  {
+   "file": "results/metrics/part_a_local_validation.csv",
+   "sha256": "ae3231f068d058c96c17495c4dd117853fbf187cdfd560cf3cf2416acfe67a4c"
+  },
+  {
+   "file": "results/metrics/part_a_uncertainty.csv",
+   "sha256": "8f11b28fd590dfd533cd611888a0815c160d81f347c7cc379ef6f12845f53ab1"
+  },
+  {
+   "file": "results/metrics/part_b_changed_field.csv",
+   "sha256": "2faac3bd23eca79163e13f2833d15f6b44282ae68be7d17a047503fb4bfda579"
+  },
+  {
+   "file": "results/metrics/part_b_thermal.csv",
+   "sha256": "789cb332051aa8999f88501efc50bb3663e1772da6d09bcb4c8f2e1da08b86c6"
+  }
+ ]
+}

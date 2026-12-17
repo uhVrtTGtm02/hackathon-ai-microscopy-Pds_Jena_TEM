@@ -1,0 +1,16 @@
+{
+ "seed": 1,
+ "passes": 40,
+ "batch": 125,
+ "n_train": 20000,
+ "peak_lr": 0.001,
+ "weight_decay": 0.01,
+ "warmup_fraction": 0.05,
+ "final_fraction": 0.01,
+ "grad_clip": 1,
+ "validate_every": 2,
+ "autocast": "bfloat16",
+ "optimiser": "AdamW",
+ "schedule": "linear warm-up, cosine",
+ "normalisation_images": 8192
+}

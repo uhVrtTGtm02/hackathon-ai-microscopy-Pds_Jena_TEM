@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tem-inverse-modeling"
+version = "1.0.0"
+description = "CTF and diffraction parameter estimation for TEM-view Hackathon Challenge 3"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.2", "scipy>=1.15", "pandas>=2.2"]
+
+[project.optional-dependencies]
+ml = ["torch>=2.6"]
+dev = ["pytest>=8", "ruff>=0.9", "matplotlib>=3.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tem_inverse = ["configs/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["./part_b/*.py"]  # kept as their author delivered them
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Frozen numerical sources are kept as they were validated.
+"src/tem_inverse/part_a/ctf_fit.py" = ["ALL"]
+"src/tem_inverse/part_a/ctf_physics.py" = ["ALL"]
+"src/tem_inverse/part_a/estimator.py" = ["ALL"]
+"src/tem_inverse/part_a/refinement.py" = ["ALL"]
+"src/tem_inverse/part_b/diffraction.py" = ["ALL"]
+"experiments/exit_wave/exit_wave.py" = ["ALL"]
+
+[tool.ruff.format]
+exclude = ["src/tem_inverse/part_a/*.py", "src/tem_inverse/part_b/diffraction.py", "experiments/exit_wave/exit_wave.py"]

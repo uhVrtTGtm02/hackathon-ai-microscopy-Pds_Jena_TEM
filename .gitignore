@@ -1,0 +1,26 @@
+# Downloaded or generated inputs
+external/
+assets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Run outputs, and the copy of the data that part_b/run.py reads
+runs/
+part_b/data/
+part_b/results/
+*.log
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

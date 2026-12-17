@@ -1,0 +1,52 @@
+{
+  "max_epochs": 40,
+  "patience": 5,
+  "min_epochs": 10,
+  "batch_size": 32,
+  "lr": 0.001,
+  "seed": 0,
+  "models": [
+    {
+      "name": "M3",
+      "arch": "uniform",
+      "data": "fixed",
+      "loss": "task",
+      "seed": 0
+    },
+    {
+      "name": "M4",
+      "arch": "uniform",
+      "data": "refreshed",
+      "loss": "task",
+      "seed": 0
+    },
+    {
+      "name": "M5",
+      "arch": "full",
+      "data": "refreshed",
+      "loss": "task",
+      "seed": 0
+    },
+    {
+      "name": "M5_radial",
+      "arch": "radial",
+      "data": "refreshed",
+      "loss": "task",
+      "seed": 0
+    },
+    {
+      "name": "M6",
+      "arch": "full",
+      "data": "refreshed",
+      "loss": "task_kl",
+      "seed": 0
+    },
+    {
+      "name": "M6_shufsup",
+      "arch": "full",
+      "data": "refreshed",
+      "loss": "task_kl_shuffled",
+      "seed": 0
+    }
+  ]
+}

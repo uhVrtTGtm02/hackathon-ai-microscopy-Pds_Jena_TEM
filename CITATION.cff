@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it and cite TEM-view.
+title: Physics-Guided Inverse Modeling and Measurement Reliability in TEM
+type: software
+authors:
+  - name: The tem-inverse-modeling authors
+version: 1.0.0
+date-released: "2026-12-17"
+references:
+  - type: software
+    title: "Seeing with Electrons (TEM-view): a physics-based transmission electron microscope simulator and digital twin"
+    authors:
+      - family-names: dos Reis
+        given-names: Roberto
+        orcid: "https://orcid.org/0000-0002-6011-6078"
+    doi: 10.5281/zenodo.24124292
+    year: 2026

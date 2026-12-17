@@ -1,0 +1,9 @@
+# Versions used for the recorded results (Python 3.12.3). CPU only.
+numpy==2.4.5
+scipy==1.17.1
+pandas==3.0.3
+python-dateutil==2.9.0.post0
+six==1.16.0
+
+# Figures of part_b/run.py and scripts/make_figures.py
+matplotlib==3.11.2
